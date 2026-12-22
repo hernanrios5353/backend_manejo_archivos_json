@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "nombre": "Hernan",
+    "apellido": "Rios",
+    "edad": 28
+  },
+  {
+    "id": 2,
+    "nombre": "Arleem",
+    "apellido": "Vivar",
+    "edad": 20
+  },
+  {
+    "id": 3,
+    "nombre": "Jhon",
+    "apellido": "Salcedo",
+    "edad": 25
+  }
+]

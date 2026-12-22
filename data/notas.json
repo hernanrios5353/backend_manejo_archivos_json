@@ -1,0 +1,10 @@
+[
+  {
+    "id": 10,
+    "id_alumno": 2,
+    "id_curso": 3,
+    "nota": 18,
+    "periodo": "Bimestre 1",
+    "observacion": "Buen desempeño académico"
+  }
+]
